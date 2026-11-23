@@ -12,5 +12,6 @@ actions:
   - action: persistent_notification.create
     data:
       title: Helios Optimalization Completed
+      notification_id: helios_calculator_notification
       message: "Minimum Costs: €{{ optimalization_result.total_cost_eur }}"
 mode: single
