@@ -7,7 +7,7 @@ from scipy.optimize import linprog
 
 _LOGGER = logging.getLogger(__name__)
 
-def solve_optimize_energy_cost(start_time: string, demand: float, price_low: float, price_high: float) -> dict[str, Any]:
+def solve_optimize_energy_cost(start_time: str, demand: float, price_low: float, price_high: float) -> dict[str, Any]:
     """Synchronous, CPU-intensive function that executes SciPy HiGHS."""
     t_start = time.perf_counter()
     

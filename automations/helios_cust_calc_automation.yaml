@@ -1,17 +1,24 @@
-alias: Helios Calculator - Optimize Schedule
-description: Proof of Concept for the LP solver in a custom component
-triggers: []
+alias: HELIOS Calculator Optimize Energy Cost
+description: Proof of Concept for the LP solver in a Home Assistant Custom Component
+triggers:
+  - trigger: homeassistant
+    event: start
+  - trigger: time_pattern
+    alias: Triggers the Automation at the Hour
+    id: HA-Hourly
+    hours: /1
 conditions: []
 actions:
-  - action: helios_calculator.optimize_schedule
+  - action: helios_calculator.optimize_energy_cost
     data:
-      energy_demand_kwh: 10.0
-      grid_price_low: 0.15
-      grid_price_high: 0.35
+      energy_demand_kwh: 23
+      grid_price_low: 0.08
+      grid_price_high: 0.37
     response_variable: optimalization_result
   - action: persistent_notification.create
     data:
       title: Helios Optimalization Completed
       notification_id: helios_calculator_notification
-      message: "Minimum Costs: €{{ optimalization_result.total_cost_eur }}"
+      message: 'Minimum Costs: €{{ optimalization_result.total_cost_eur }}'
+    enabled: false
 mode: single
