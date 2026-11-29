@@ -1,6 +1,17 @@
 # Release Notes
 
-## 0.8.4 (2026-10-24) Updates after Review
+## 0.8.7 and 0.8.5 (2026-11-29) Updates after Review by Frenck
+- Adapted the release number to 0.8.7 in the manifest.json and added codeowners
+- Adapted the icon.png to be 256x256 and the logo.png to be 1024x178
+- Adapted the example automation/helios_cust_calc_automation.yaml to use helios_calculator.optimize_energy_cost iso helios_calculator.optimize_schedule
+- Removed the custom_components/helios_calculator/__init__.py.prev from the release (was already removed from github)
+- Changed annotation in custom_components/helios_calculator/helios_calculator.py (line 10) start_time: string to start_time_str
+- Added custom_components/helios_calculator/translations/en.json (next to nl.json en string.json)
+- Added a sensor.py to reflect the required entity updated by the service
+- Updated the README.md and the DOC.md to reflect the helios_calculator.optimal_cost service
+- Removed obsolute custom_components/HeliosCalculator.txt
+
+## 0.8.4 (2026-10-24) Updates after Review by Frenck
 - Added a Sensor to the Custom Component with the resulting optimal cost state and attributes
 - Documentation updates/alignment
 
