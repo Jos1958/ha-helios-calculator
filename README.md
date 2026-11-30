@@ -20,24 +20,24 @@ and 3 variables (Low and High Tarif Energy and Solar Production).
 
 ## Installation
 - **Prerequisites:**
-  - HACS installation on your Home Assistant System
+  * Access to Marketplace (via Settings) on your Home Assistant System
     
-- **HACS:** 
-  * On the HACS Dashboard: **Search** for "Helios Calculator"
-  * Click the **"Helios Calculator"** to open the Helios README page with the <Download> button
-  * Press the **"Download"** button to download the Helios Calculator (to /config/custom_components/helios_calculator)
-  * **Herstart** Home Assistant
+- **Marketplace:** 
+  * On the Marketplace Browse Tab: **Search** for "Helios Calculator"
+  * Click the **"Helios Calculator"** to open the Helios README page with the [Install] button
+  * Press the **[Install]** button to start the installation
+  * Press the **[Install]** button again to accept the warning and to start the download
+  * Helios Calculator is stored in the following folder: /config/custom_components/helios_calculator
 
 - **Integration:**
-  * Open the Integration Page (**Settings** -> **Devices and Services** - **[Integrations]**)
-  * Press the **+ Add Integration** button
-  * Search for "Helios Calculator"
-  * Click the "Helios Calculator"
-  * A Popup appears for the Helios Calculator with a "Send" button
-  * Press **Send** to add the integration 
+  * Press **Send** to add the Helios Calculator integration 
   * A popup appears: "Configuration created for Helios Calculator" with a "Complete" button
   * Press **Complete** to close the popup
   * **Note:** All further configuration is done in the call to Helios Calculator Service  
+
+- **Restart** Home Assistant
+  * Make sure that all modules of Helios Calculator are reloaded
+- Create an **Automation** to start the Helios Calculator Service (see the example)
 
 ## What's New:
 - **Proof of Concept**: for LINPROG in a HA Custom Component
